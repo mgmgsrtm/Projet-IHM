@@ -1,0 +1,1 @@
+Lien de la présentation Canva pour l'itération 1 : https://www.canva.com/design/DAGjYcax618/UWBP1p5natSLfD4kSakGQw/edit?utm_content=DAGjYcax618&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
